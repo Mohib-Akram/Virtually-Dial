@@ -1,0 +1,100 @@
+.carousel-item img {
+  height: 100vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+.header-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.hero-section {
+  position: absolute;
+  top: 28%;
+  left: 0;
+  width: 100%;
+}
+
+@media (max-width: 991px) {
+  .hero-section {
+    top: 28%;
+    text-align: center;
+  }
+
+  .hero-section p {
+    font-size: 1.5rem;
+  }
+
+  .hero-section img {
+    max-width: 250px;
+    margin: 20px auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-section {
+    top: 35%;
+    padding: 0 15px;
+    text-align: center;
+    justify-content: center;
+  }
+
+  .hero-section p {
+    font-size: 1.2rem;
+    line-height: 1.5;
+  }
+
+  .hero-section button {
+    font-size: 0.9rem;
+    padding: 8px 15px;
+  }
+
+  .hero-section img {
+    max-width: 200px;
+  }
+}
+
+.nav-tabs .nav-link {
+  border-top-left-radius: 1.25rem;
+  border-top-right-radius: 1.25rem
+}
+
+.nav-tabs .nav-link {
+  color: white;
+  background-color: transparent;
+  border: none !important;
+}
+
+
+.nav-tabs .nav-link.active {
+  background-color:#e6f2f5;;
+  color: #15495E;
+  border: none !important;
+}
+
+.page4{
+  background-image: url("images/5df20049e6efd7ebcc312fd22c6689765768c34b.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+}
+.accordion-button:not(.collapsed) {
+    color: white;
+    background-color: blue;
+}
+.page5{
+  background-color: #15495E;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.page6{
+    background-image: url("images/Rectangle\ \(3\).png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+
+}
